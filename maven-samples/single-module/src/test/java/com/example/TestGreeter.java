@@ -26,6 +26,12 @@ public class TestGreeter {
 
     assertThat(greeter.greet(someone), containsString(someone));
   }
+
+  
+  @Test
+  public void IntentionalFailure2() {
+   assertTrue(false);
+  }
   
   @Test
   public void greetShouldIncludeGreetingPhrase() {
